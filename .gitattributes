@@ -1,0 +1,3 @@
+# The workbooks and Power Query contain the analysis. Python builds and checks the files.
+make_workbook.py -linguist-detectable
+tests/** -linguist-detectable
