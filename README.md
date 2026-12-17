@@ -1,5 +1,7 @@
 # Why did Ganjlik miss its profit budget?
 
+https://github.com/user-attachments/assets/5f3498be-763a-49e5-b8a0-f4617e1c3ece
+
 Compare budgeted and actual profit in [Excel](output/budget_vs_actual.xlsx), break down the gap by month in a [PivotTable](output/monthly_pivot.xlsx), or reconcile the two ledgers with [Power Query](variance.pq).
 
 **Synthetic data.** Four café branches, January through June. All amounts are in AZN. The generator simulates weaker sales at Ganjlik and higher ingredient costs from April. The exercise measures how much each line contributes to the profit gap.
